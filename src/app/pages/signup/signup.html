@@ -1,0 +1,33 @@
+<div class="register-container">
+
+  <div class="register-card">
+
+    <h1>Sign Up</h1>
+
+    <form (ngSubmit)="onRegister()">
+
+      <input type="text" placeholder="Enter username" [(ngModel)]="username" name="username" />
+
+      <input type="email" placeholder="Enter email" [(ngModel)]="email" name="email" />
+
+      <input type="password" placeholder="Enter password" [(ngModel)]="password" name="password" />
+
+      <button type="button" (click)="onRegister()" [disabled]="
+    username.length < 6 ||
+    !email.includes('@') ||
+    password.length < 6
+  ">
+        Sign Up
+      </button>
+
+    </form>
+
+    <p>
+      Already have an account?
+
+      <a routerLink="/login">Login</a>
+    </p>
+
+  </div>
+
+</div>

@@ -1,0 +1,41 @@
+<div class="journal-form">
+
+  <input
+
+    type="text"
+
+    placeholder="Enter title"
+
+    [ngModel]="title"
+
+    (ngModelChange)="titleChange.emit($event)"
+
+  />
+
+  <textarea
+
+    rows="8"
+
+    placeholder="Enter content"
+
+    [ngModel]="content"
+
+    (ngModelChange)="contentChange.emit($event)"
+
+  ></textarea>
+
+  <button
+    (click)="submitJournal.emit()"
+  >
+
+    {{
+
+      isEditing
+        ? 'Update Journal'
+        : 'Add Journal'
+
+    }}
+
+  </button>
+
+</div>

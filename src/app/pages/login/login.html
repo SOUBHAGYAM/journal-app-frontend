@@ -1,0 +1,39 @@
+<div class="auth-container">
+
+  <div class="auth-card">
+
+    <h1>Login</h1>
+
+    <input
+      type="text"
+      placeholder="Enter username"
+      [(ngModel)]="username"
+    />
+
+    <input
+      type="password"
+      placeholder="Enter password"
+      [(ngModel)]="password"
+    />
+
+    <button
+      type="button"
+      (click)="onLogin()"
+
+      [disabled]="
+        username.length < 6 ||
+        password.length < 6
+      "
+    >
+      Login
+    </button>
+
+    <p>
+      Don't have an account?
+
+      <a routerLink="/signup">Sign Up</a>
+    </p>
+
+  </div>
+
+</div>

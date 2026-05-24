@@ -1,0 +1,36 @@
+.dashboard-container {
+  padding: 40px;
+  background-color: #f4f7fb;
+  min-height: 100vh;
+}
+
+.dashboard-grid {
+
+  display: grid;
+
+  grid-template-columns: 450px 1fr;
+
+  gap: 50px;
+
+  align-items: start;
+
+  padding: 40px;
+}
+
+.journals-section {
+
+  width: 100%;
+}
+
+.journals-section h1 {
+
+  margin-bottom: 40px;
+
+  font-size: 64px;
+}
+
+@media (max-width: 900px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
