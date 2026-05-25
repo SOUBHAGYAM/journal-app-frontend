@@ -1,25 +1,36 @@
 import { Injectable } from '@angular/core';
+
 import { HttpClient } from '@angular/common/http';
 
 @Injectable({
   providedIn: 'root'
 })
+
 export class AuthService {
 
-  private apiUrl = 'http://localhost:8080';
+  private apiUrl =
+  'https://journal-app-backend-production-06ad.up.railway.app/public';
 
-  constructor(private http: HttpClient) {}
+  constructor(
+    private http: HttpClient
+  ) {}
 
   register(userData: any) {
+
     return this.http.post(
-      `${this.apiUrl}/public/signup`,
+
+      `${this.apiUrl}/signup`,
+
       userData
     );
   }
 
   login(loginData: any) {
+
     return this.http.post(
-      `${this.apiUrl}/public/login`,
+
+      `${this.apiUrl}/login`,
+
       loginData
     );
   }

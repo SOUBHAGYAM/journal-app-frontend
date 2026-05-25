@@ -18,7 +18,7 @@ import { Observable } from 'rxjs';
 export class Journal {
 
   private apiUrl =
-    'http://localhost:8080/journal';
+    'https://journal-app-backend-production-06ad.up.railway.app/journal';
 
   constructor(
     private http: HttpClient
